@@ -1,7 +1,7 @@
 # Acquisition Brief — PhantomInfra
 
 **Version:** 1.4.1  
-**Status:** Pre-revenue · working runtime + live edge · **Proprietary IP**  
+**Status:** Pre-revenue · working runtime + live edge · **MIT-licensed software**  
 **Thesis:** Own the speculative execution layer for the edge, and backend latency becomes a commit — not a round trip.
 
 **Live demo:** https://phantominfra-edge.matthewlooney5.workers.dev  
@@ -10,7 +10,7 @@
 
 ## Executive summary
 
-PhantomInfra is a **proprietary** speculative zero-latency edge engine: predict the next API/tool call, pre-execute on copy-on-write branches with shadow side effects, then **commit** (~0ms) or **roll back**.  
+PhantomInfra is a speculative zero-latency edge engine: predict the next API/tool call, pre-execute on copy-on-write branches with shadow side effects, then **commit** (~0ms) or **roll back**.  
 
 There is no ARR story. The asset is **runtime IP + Cloudflare reference edge + acquirer-shaped adapters + diligence pack**, offered for:
 
@@ -34,7 +34,7 @@ There is no ARR story. The asset is **runtime IP + Cloudflare reference edge + a
 
 3. **Diligence artifacts included**  
    - Whitepaper · IP inventory · patent/trade-secret notice  
-   - Proprietary + commercial + evaluation licenses  
+   - MIT License and separate commercial and evaluation documents  
    - Assignment outline · term sheet outline · data room index  
    - Threat model · OpenAPI · bench · live `/v1/proof` (~100×+ hit vs miss in demo)  
    - `/v1/value` diligence snapshot · audit export · brand wordmark  
@@ -45,11 +45,11 @@ There is no ARR story. The asset is **runtime IP + Cloudflare reference edge + a
 5. **Low integration cost**  
    Drop-in adapters wrap an existing route map. Shadow effects keep irreversible I/O off production until confirm.
 
-## Proprietary licensing (current)
+## Software license and optional agreements
 
 | Document | Role |
 |----------|------|
-| [LICENSE](../LICENSE) | All rights reserved + limited evaluation grant |
+| [LICENSE](../LICENSE) | MIT License |
 | [LICENSE-EVALUATION.md](./LICENSE-EVALUATION.md) | Diligence / demo only |
 | [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md) | Production / OEM / SaaS framework |
 | [ASSIGNMENT.md](./ASSIGNMENT.md) | Exclusive IP transfer outline |
@@ -57,7 +57,7 @@ There is no ARR story. The asset is **runtime IP + Cloudflare reference edge + a
 | [PATENT-NOTICE.md](./PATENT-NOTICE.md) | Trade secret + reserved patent rights |
 | [NOTICE](../NOTICE) | Third-party OSS pass-through |
 
-**Not open source.** Redistribution and production use require a signed commercial license or acquisition.
+The MIT License permits redistribution and production use without a separate agreement.
 
 ## Transaction paths
 
@@ -90,7 +90,7 @@ curl -s "https://phantominfra-edge.matthewlooney5.workers.dev/v1/value"
 ## Ask framing (non-binding)
 
 Strategic **technology acquisition** or **acqui-hire** into an edge or agent runtime org.  
-Value = **proprietary runtime IP + edge reference + adapters + brand**, not ARR.
+Value = **runtime IP + edge reference + adapters + brand**, not ARR.
 
 Secondary: paid commercial license if exclusive sale is not the fit.
 

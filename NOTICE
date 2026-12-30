@@ -1,6 +1,6 @@
 # NOTICE — Third-Party Software
 
-PhantomInfra first-party code is proprietary (see [LICENSE](./LICENSE)).
+PhantomInfra first-party code is MIT-licensed (see [LICENSE](./LICENSE)).
 
 This product may include or depend on third-party open-source packages installed via npm. Those packages remain under their respective licenses (commonly MIT, Apache-2.0, BSD, ISC, and similar). Review `package-lock.json` and each package’s `LICENSE` file under `node_modules/` for authoritative terms.
 
