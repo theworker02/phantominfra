@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://phantominfra-edge.matthewlooney5.workers.dev/"><img src="https://img.shields.io/badge/live_demo-workers.dev-0d8f7a?style=flat-square" alt="Live demo" /></a>
   <a href="docs/CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.4.2-0c1420?style=flat-square" alt="Version 1.4.2" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-0c1420?style=flat-square" alt="Proprietary" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0c1420?style=flat-square" alt="MIT" /></a>
   <a href="docs/ACQUISITION.md"><img src="https://img.shields.io/badge/status-diligence--ready-0d8f7a?style=flat-square" alt="Diligence ready" /></a>
   <a href="docs/IP.md"><img src="https://img.shields.io/badge/IP-inventory-0c1420?style=flat-square" alt="IP" /></a>
   <a href=".github/FUNDING.yml"><img src="https://img.shields.io/badge/thanks.dev-theworker02-4a5a6a?style=flat-square" alt="thanks.dev" /></a>
@@ -106,11 +106,11 @@ export default {
 
 ## License
 
-**Proprietary** — All Rights Reserved. Not open source.
+**MIT License** — commercial use is permitted.
 
 - Root terms: [`LICENSE`](LICENSE)
-- Evaluation / demo: [`docs/LICENSE-EVALUATION.md`](docs/LICENSE-EVALUATION.md)
-- Commercial production: [`docs/LICENSE-COMMERCIAL.md`](docs/LICENSE-COMMERCIAL.md)
+- Separate evaluation terms: [`docs/LICENSE-EVALUATION.md`](docs/LICENSE-EVALUATION.md)
+- Optional commercial agreement: [`docs/LICENSE-COMMERCIAL.md`](docs/LICENSE-COMMERCIAL.md)
 - Exclusive sale: [`docs/ASSIGNMENT.md`](docs/ASSIGNMENT.md) · [`docs/ACQUISITION.md`](docs/ACQUISITION.md)
 - Third-party OSS: [`NOTICE`](NOTICE)
 
